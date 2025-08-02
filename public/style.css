@@ -1,0 +1,115 @@
+/* Custom styles and overrides for Bootstrap */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #1a1a1a;
+    background-color: #f8f9fa; /* Light background for the whole page */
+}
+
+h2 {
+    padding-top: 2.5rem; /* calc(8px * 5) */
+    padding-bottom: 1rem; /* calc(8px * 2) */
+}
+
+/* Ensure custom hide/show works with Bootstrap's display utilities */
+.d-none {
+    display: none !important;
+}
+
+.d-block {
+    display: block !important;
+}
+
+/* Card specific styling */
+.card {
+    /* Bootstrap's .card class already handles borders, shadows, and padding. */
+    /* width: 15rem; */ /* Remove fixed width, let Bootstrap grid handle it */
+    height: auto; /* Allow height to adjust based on content */
+    /* cursor: pointer; */ /* Removed, as specific links are now used */
+}
+
+.card-img-top-wrapper { /* New wrapper for the image to add padding around it */
+    background-color: #f8f9fa; /* Match body background or white */
+    border-radius: 0.25rem 0.25rem 0 0; /* Rounded top corners */
+    overflow: hidden; /* Ensure image doesn't overflow rounded corners */
+}
+
+.project-card-image { /* New class for the project image within the card */
+    width: 100%;
+    height: 180px; /* Increased height for the image */
+    object-fit: contain; /* Changed to contain to show full image, like in the example */
+    /* border-radius: 0.25rem; */ /* Rounded corners handled by parent wrapper */
+    display: block; /* Ensure it takes full width of its wrapper */
+}
+
+
+
+.card-title {
+    font-size: 1.5rem; /* Larger font size for title */
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    /* text-overflow: ellipsis; */ /* Removed, allow wrapping */
+    /* white-space: nowrap; */ /* Removed, allow wrapping */
+    /* overflow: hidden; */ /* Removed, allow wrapping */
+}
+
+.project-card-description { /* New class for the project description */
+    font-size: 0.9rem; /* Adjust font size */
+    /* margin-bottom: 1rem; */ /* More space below description, now mb-3 in HTML */
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Old card styles (can be removed if not used elsewhere) */
+.card-text { /* This was used for duration and description previously */
+    font-size: 0.7rem; /* Adjust font size */
+    margin-bottom: 0.5rem;
+}
+
+.card-icon-container { /* This was for the old icon display */
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.icon {
+    height: 25px;
+    width: 25px; /* Ensure width is also fixed for consistency */
+    object-fit: contain; /* Maintain aspect ratio without cropping */
+}
+
+/* Detail Project Section */
+.detail-image {
+    max-width: 100%;
+    height: auto; /* Allow height to be auto */
+    max-height: 400px; /* Optional: limit max height for larger images */
+    object-fit: contain; /* Ensure the image fits without cropping */
+    display: block; /* Make it a block element for margin auto */
+    margin: 0 auto 1.5rem auto; /* Center the image and add bottom margin */
+}
+
+.detail-tech-icons {
+    display: flex;
+    gap: 10px;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.detail-tech-icons img {
+    height: 30px;
+    width: 30px;
+    margin: 0;
+}
+
+/* Thumbnail for edit form */
+.thumbnailEditImage {
+    width: 100px; /* Adjust as needed */
+    height: 50px; /* Adjust as needed */
+    background-size: cover;
+    background-position: center;
+    border-radius: 4px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.25);
+}

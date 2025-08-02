@@ -1,0 +1,320 @@
+{{!-- Navbar --}}
+<nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm mb-5 fixed-top">
+    <div class="container-fluid">
+        <a class="navbar-brand fw-bold fs-4" href="/">
+            {{!-- Logo atau inisial --}}
+            <i class="fs-1 bi bi-pc-display-horizontal"></i>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav align-items-center">
+                <li class="nav-item me-3">
+                    <a class="nav-link" href="/#tech-stack">Tech Stack</a>
+                </li>
+                <li class="nav-item me-3">
+                    <a class="nav-link" href="/#work-experiences">Experience</a>
+                </li>
+                <li class="nav-item me-3">
+                    <a class="nav-link" href="/#addproject">Add Projects</a>
+                </li>
+                <li class="nav-item me-3">
+                    <a class="nav-link" href="/#myproject">Projects</a>
+                </li>
+                <li class="nav-item me-3">
+                    <a href="https://wa.me/+6282241566730" class="btn btn-success rounded-pill px-4 py-2"><i class="bi bi-whatsapp"></i> Mari Bicara</a>
+                </li>
+                <li class="nav-item">
+                    <a href="https://drive.google.com/file/d/1udqWTydyQmzmjQoEehr1Adh1UPG3z5ys/view?usp=drive_link" class="btn btn-dark rounded-pill px-4 py-2"><i class="bi bi-file-earmark-arrow-down"></i> Unduh CV</a>
+                </li>
+                <li class="nav-item ms-3">
+                    <a class="nav-link" href="#">
+                        <i class="bi bi-moon"></i> {{!-- Contoh ikon bulan Bootstrap Icons --}}
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav><br><br><br><br>
+
+{{!-- Bagian About Me / Hero Section --}}
+<div class="p-4 p-md-5 rounded mb-5">
+    <div class="row align-items-center">
+        <div class="col-md-4 text-center mb-4 mb-md-0">
+            {{!-- Gambar Profil --}}
+            <img src="/images/fp.jpg" class="img-fluid rounded shadow-sm" alt="Gambar Profil" style="width: 200px; height: 300px; object-fit: cover;">
+        </div>
+        <div class="col-md-8 text-center text-md-start">
+            {{!-- Judul dan Subtitle --}}
+            <h1 class="display-5 fw-bold mb-2">Hi, Saya Aldiansyah 👋</h1>
+            <p class="lead text-muted mb-3">Calon Full-Stack Developer</p>
+            {{!-- Deskripsi --}}
+            <p class="mb-4">
+                Saya membangun dan mengirimkan produk digital dari awal hingga produksi.
+                Bersemangat menciptakan solusi ujung-ke-ujung yang mengubah ide menjadi aplikasi fungsional.
+                Dengan pengalaman kuat di pengembangan *frontend* dan *backend*, saya menangani semuanya
+                dari konsep awal hingga implementasi dan pemeliharaan.
+            </p>
+            {{!-- Lokasi dan Ketersediaan --}}
+            <p class="text-muted small mb-3">
+                <i class="bi bi-geo-alt-fill me-1"></i> Ciamis, Jabar, Indonesia
+                <br>
+                <i class="bi bi-check-circle-fill text-success me-1"></i> Tersedia untuk proyek baru
+            </p>
+            {{!-- Tombol Aksi --}}
+            <div class="d-flex justify-content-center justify-content-md-start gap-2">
+                <a href="https://wa.me/+6282241566730" class="btn btn-dark btn-lg rounded-pill px-4"><i class="bi bi-whatsapp"></i> Mari Bicara</a>
+                <a href="https://drive.google.com/file/d/1udqWTydyQmzmjQoEehr1Adh1UPG3z5ys/view?usp=drive_link" class="btn btn-outline-dark btn-lg rounded-pill px-4" ><i class="bi bi-file-earmark-arrow-down"></i> Unduh CV</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+{{!-- Bagian Tech Stack --}}
+<div class="p-4 p-md-5 rounded mb-5" id="tech-stack">
+    <h2 class="mb-4">Tech Stack - Tools I Use Everyday</h2>
+    <div class="d-flex flex-wrap justify-content-around align-items-center gap-4">
+        <div class="text-center">
+            <img src="https://placehold.co/60x60/007ACC/ffffff?text=TS" alt="TypeScript" class="img-fluid mb-2 rounded">
+            <p class="small text-muted">TypeScript</p>
+        </div>
+        <div class="text-center">
+            <img src="https://placehold.co/60x60/F7DF1E/000000?text=JS" alt="JavaScript" class="img-fluid mb-2 rounded">
+            <p class="small text-muted">JavaScript</p>
+        </div>
+        <div class="text-center">
+            <img src="https://placehold.co/60x60/336791/ffffff?text=PG" alt="PostgreSQL" class="img-fluid mb-2 rounded">
+            <p class="small text-muted">PostgreSQL</p>
+        </div>
+        <div class="text-center">
+            <img src="https://placehold.co/60x60/47A248/ffffff?text=MG" alt="MongoDB" class="img-fluid mb-2 rounded">
+            <p class="small text-muted">MongoDB</p>
+        </div>
+        <div class="text-center">
+            <img src="https://placehold.co/60x60/512BD4/ffffff?text=.NET" alt=".NET" class="img-fluid mb-2 rounded">
+            <p class="small text-muted">.NET</p>
+        </div>
+        <div class="text-center">
+            <img src="https://placehold.co/60x60/222222/ffffff?text=Unity" alt="Unity" class="img-fluid mb-2 rounded">
+            <p class="small text-muted">Unity</p>
+        </div>
+        <div class="text-center">
+            <img src="https://placehold.co/60x60/61DAFB/000000?text=React" alt="React" class="img-fluid mb-2 rounded">
+            <p class="small text-muted">React</p>
+        </div>
+        <div class="text-center">
+            <img src="https://placehold.co/60x60/000000/ffffff?text=Next.js" alt="Next.js" class="img-fluid mb-2 rounded">
+            <p class="small text-muted">Next.js</p>
+        </div>
+        <div class="text-center">
+            <img src="https://placehold.co/60x60/06B6D4/ffffff?text=Tailwind" alt="Tailwind CSS" class="img-fluid mb-2 rounded">
+            <p class="small text-muted">Tailwind CSS</p>
+        </div>
+    </div>
+</div>
+
+{{!-- Bagian Work Experiences --}}
+<div class="p-4 p-md-5 rounded mb-5" id="work-experiences">
+    <h2 class="mb-4">Work Experiences:</h2>
+
+    {{!-- Pengalaman 1 --}}
+    <div class="d-flex align-items-start mb-4">
+        <img src="https://placehold.co/60x60/FF6600/ffffff?text=DW" alt="DumbWays.id Logo" class="me-3 rounded">
+        <div>
+            <h5 class="fw-bold mb-0">Mentor Full Stack Web Developer</h5>
+            <p class="text-muted mb-2">DumbWays Indonesia <span class="float-end text-end">Oct 2022 - Present</span></p>
+            <ul class="list-unstyled">
+                <li><i class="bi bi-dot me-1"></i> Mentoring students in Full Stack Development bootcamp</li>
+                <li><i class="bi bi-dot me-1"></i> Teaching JavaScript, React, Node.js, and related technologies</li>
+                <li><i class="bi bi-dot me-1"></i> Providing code reviews and technical guidance</li>
+                <li><i class="bi bi-dot me-1"></i> Developing curriculum and learning materials</li>
+                <li><i class="bi bi-dot me-1"></i> Conducting technical interviews and assessments</li>
+            </ul>
+            <div class="d-flex flex-wrap gap-2 mt-2">
+                <span class="badge bg-light text-dark border">JavaScript</span>
+                <span class="badge bg-light text-dark border">React</span>
+                <span class="badge bg-light text-dark border">Node.js</span>
+                <span class="badge bg-light text-dark border">Express</span>
+                <span class="badge bg-light text-dark border">PostgreSQL</span>
+            </div>
+        </div>
+    </div>
+
+    {{!-- Pengalaman 2 --}}
+    <div class="d-flex align-items-start mb-4">
+        <img src="https://placehold.co/60x60/222222/ffffff?text=SE" alt="Company Logo" class="me-3 rounded">
+        <div>
+            <h5 class="fw-bold mb-0">Full Stack Web Developer</h5>
+            <p class="text-muted mb-2">Leapcode <span class="float-end text-end">Oct 2023 - Mar 2024</span></p>
+            <ul class="list-unstyled">
+                <li><i class="bi bi-dot me-1"></i> Develop and maintain web applications</li>
+            </ul>
+            <div class="d-flex flex-wrap gap-2 mt-2">
+                <span class="badge bg-light text-dark border">React</span>
+                <span class="badge bg-light text-dark border">Node.js</span>
+                <span class="badge bg-light text-dark border">MongoDB</span>
+                <span class="badge bg-light text-dark border">Tailwind</span>
+            </div>
+        </div>
+    </div>
+
+    {{!-- Pengalaman 3 --}}
+    <div class="d-flex align-items-start mb-4">
+        <img src="https://placehold.co/60x60/000000/ffffff?text=SE" alt="Company Logo" class="me-3 rounded">
+        <div>
+            <h5 class="fw-bold mb-0">Internship Full Stack Web Developer</h5>
+            <p class="text-muted mb-2">DumbWays Indonesia <span class="float-end text-end">May 2019 - Oct 2019</span></p>
+            <ul class="list-unstyled">
+                <li><i class="bi bi-dot me-1"></i> Assisted in developing web applications using HTML, CSS, and JavaScript</li>
+                <li><i class="bi bi-dot me-1"></i> Worked on IoT projects involving hardware integration and PCB assembly</li>
+                <li><i class="bi bi-dot me-1"></i> Identified and fixed software bugs, ensuring optimal performance and security</li>
+            </ul>
+            <div class="d-flex flex-wrap gap-2 mt-2">
+                <span class="badge bg-light text-dark border">JavaScript</span>
+                <span class="badge bg-light text-dark border">HTML</span>
+                <span class="badge bg-light text-dark border">CSS</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+{{!-- Bagian Tambah Proyek --}}
+<div class="addProject p-4 rounded mb-5" id="addproject">
+    <h2 class="text-center mb-4">ADD MY PROJECT</h2>
+    <form id="addProjectForm" action="/project" method="POST">
+        <div class="mb-3">
+            <label for="name" class="form-label fw-bold">Project Name</label>
+            <input type="text" name="name" id="name" class="form-control" required>
+        </div>
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <label for="startDate" class="form-label fw-bold">Start Date</label>
+                <input type="date" name="startDate" id="startDate" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+                <label for="endDate" class="form-label fw-bold">End Date</label>
+                <input type="date" name="endDate" id="endDate" class="form-control" required>
+            </div>
+        </div>
+        <div class="mb-3">
+            <label for="description" class="form-label fw-bold">Description</label>
+            <textarea name="description" id="description" class="form-control" rows="5" required></textarea>
+        </div>
+        <div class="mb-3">
+            <label for="tech" class="form-label fw-bold">Technologies</label>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="checkbox" name="tech1" id="tech1">
+                        <label class="form-check-label" for="tech1">Node JS</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="checkbox" name="tech2" id="tech2">
+                        <label class="form-check-label" for="tech2">React JS</label>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="checkbox" name="tech3" id="tech3">
+                        <label class="form-check-label" for="tech3">Next JS</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="checkbox" name="tech4" id="tech4">
+                        <label class="form-check-label" for="tech4">Typescript</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mb-4">
+            <label for="image" class="form-label fw-bold">Upload Image</label>
+            <input type="file" name="imageFile" id="image" class="form-control" accept="image/*">
+            <input type="hidden" name="image" id="hiddenImage"> {{!-- Hidden input for Base64 image --}}
+        </div>
+        <div class="d-flex justify-content-end">
+            <button type="submit" class="btn btn-dark rounded-pill px-4">Submit</button>
+        </div>
+    </form>
+</div>
+
+{{!-- Bagian Proyek Saya --}}
+<div class="myProject py-4" id="myproject">
+    <h2 class="text-center mb-4">MY PROJECT</h2>
+    <div class="cards row row-cols-1 row-cols-sm-2 row-cols-md-2 row-cols-lg-2 g-4 justify-content-center">
+    {{#each projects}}
+        <div class="col">
+            <div class="card h-100 shadow-sm border-0 rounded-4"> {{!-- Tambah border-0 rounded-4 --}}
+                <div class="card-img-top-wrapper p-3"> {{!-- Wrapper untuk gambar --}}
+                    <img src="{{this.image}}" class="img-fluid rounded-3 project-card-image" alt="Project Image"> {{!-- Ubah card-img-top menjadi img-fluid rounded-3 --}}
+                </div>
+                <div class="card-body pt-0 pb-3 px-3"> {{!-- Sesuaikan padding --}}
+                    {{!-- Judul Proyek --}}
+                    <h4 class="card-title fw-bold mb-2">{{this.name}}</h4> {{!-- Tetap h4 --}}
+                    {{!-- Deskripsi Proyek --}}
+                    <p class="card-text text-muted project-card-description mb-3">{{this.description}}</p> {{!-- Tambah mb-3 --}}
+                    {{!-- Badge Teknologi --}}
+                    <div class="d-flex flex-wrap gap-2 mb-3"> {{!-- Tambah mb-3 --}}
+                        {{#if this.tech1}}<span class="badge bg-light text-dark border rounded-pill px-3 py-2">Next.js</span>{{/if}} {{!-- Tambah rounded-pill px-3 py-2 --}}
+                        {{#if this.tech2}}<span class="badge bg-light text-dark border rounded-pill px-3 py-2">TypeScript</span>{{/if}}
+                        {{#if this.tech3}}<span class="badge bg-light text-dark border rounded-pill px-3 py-2">Node.js</span>{{/if}}
+                        {{#if this.tech4}}<span class="badge bg-light text-dark border rounded-pill px-3 py-2">Tailwind</span>{{/if}}
+                        {{!-- Tambahkan badge lain jika diperlukan --}}
+                    </div>
+                </div>
+                <div class="card-footer bg-white border-top-0 d-flex justify-content-between align-items-center pt-0 pb-3 px-3"> {{!-- Ubah justify-content-between menjadi justify-content-start dan sesuaikan padding --}}
+                    {{!-- Link Repository --}}
+                    <a href="#" class="text-decoration-none text-muted small d-flex align-items-center me-3">
+                        <i class="bi bi-github me-1"></i> Private Repository
+                    </a>
+                    {{!-- Link Live Demo --}}
+                    <a href="/project/{{this.id}}" class="text-decoration-none text-primary small d-flex align-items-center">
+                        <i class="bi bi-box-arrow-up-right me-1"></i> Live Demo
+                    </a>
+                </div>
+            </div>
+        </div>
+        {{/each}}
+    </div>
+</div>
+
+{{!-- Bagian "Let's build something together" --}}
+<div class="p-4 p-md-5 rounded text-center mb-5">
+    <h2 class="fw-bold mb-3">Let's build something together</h2>
+    <p class="lead text-muted mb-4">
+        Jangan ragu untuk menghubungi jika Anda mencari seorang *developer*, punya pertanyaan, atau hanya ingin terhubung.
+    </p>
+    <div class="d-flex justify-content-center flex-wrap gap-4 mb-4">
+        <a href="mailto:suryaelidanto@gmail.com" class="text-decoration-none text-dark d-flex align-items-center">
+            <i class="bi bi-envelope-fill fs-4 me-2"></i> aldinsh26@gmail.com
+        </a>
+        <a href="https://wa.me/6287877618724" target="_blank" class="text-decoration-none text-dark d-flex align-items-center">
+            <i class="bi bi-whatsapp fs-4 me-2"></i> +62 822-415-667-30
+        </a>
+    </div>
+</div>
+
+{{!-- Footer --}}
+<footer class="text-center py-4 rounded">
+    <p class="text-muted small mb-0">
+        &copy; 2025 Designed and coded with <i class="bi bi-heart-fill text-danger"></i> by Aldiansyah
+    </p>
+    <div class="mt-2">
+        <a href="https://github.com/aldiansyah26/" target="_blank" class="text-dark me-3">
+            <i class="bi bi-github fs-5"></i>
+        </a>
+        <a href="www.linkedin.com/in/aldiansyah-s-kom-3b2845177" target="_blank" class="text-dark">
+            <i class="bi bi-linkedin fs-5"></i>
+        </a>
+    </div>
+</footer>
+
+<script>
+    // Jalankan fungsi countDuration setelah DOM dimuat
+    document.addEventListener('DOMContentLoaded', function() {
+        document.querySelectorAll('.project-duration').forEach(span => {
+            const startDate = span.dataset.start;
+            const endDate = span.dataset.end;
+            span.textContent = window.countDuration(startDate, endDate);
+        });
+    });
+</script>

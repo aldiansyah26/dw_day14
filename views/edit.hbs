@@ -1,0 +1,63 @@
+<!--Ini adalah *template* untuk halaman edit proyek.
+
+```handlebars -->
+<div class="editProject bg-light p-4 rounded shadow-sm mb-5">
+    <h2 class="text-center mb-4">EDIT PROJECT</h2>
+    <form id="editProjectForm" action="/project/update/{{project.id}}" method="POST">
+        <div class="mb-3">
+            <label for="nameEdit" class="form-label fw-bold">Project Name</label>
+            <input type="text" name="name" id="nameEdit" class="form-control" value="{{project.name}}" required>
+        </div>
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <label for="startDateEdit" class="form-label fw-bold">Start Date</label>
+                <input type="date" name="startDate" id="startDateEdit" class="form-control" value="{{project.start_date}}" required>
+            </div>
+            <div class="col-md-6">
+                <label for="endDateEdit" class="form-label fw-bold">End Date</label>
+                <input type="date" name="endDate" id="endDateEdit" class="form-control" value="{{project.end_date}}" required>
+            </div>
+        </div>
+        <div class="mb-3">
+            <label for="descriptionEdit" class="form-label fw-bold">Description</label>
+            <textarea name="description" id="descriptionEdit" class="form-control" rows="5" required>{{project.description}}</textarea>
+        </div>
+        <div class="mb-3">
+            <label class="form-label fw-bold">Technologies</label>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="checkbox" name="tech1" id="tech1Edit" {{#if project.tech1}}checked{{/if}}>
+                        <label class="form-check-label" for="tech1Edit">Node JS</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="checkbox" name="tech2" id="tech2Edit" {{#if project.tech2}}checked{{/if}}>
+                        <label class="form-check-label" for="tech2Edit">React JS</label>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="checkbox" name="tech3" id="tech3Edit" {{#if project.tech3}}checked{{/if}}>
+                        <label class="form-check-label" for="tech3Edit">Next JS</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="checkbox" name="tech4" id="tech4Edit" {{#if project.tech4}}checked{{/if}}>
+                        <label class="form-check-label" for="tech4Edit">Typescript</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mb-3">
+            <label for="imageEdit" class="form-label fw-bold">Upload Image</label>
+            <input type="file" name="imageFile" class="form-control" id="imageEdit" accept="image/*">
+            <input type="hidden" name="image" id="hiddenImageEdit" value="{{project.image}}"> <!-- Hidden input for Base64 image -->
+            <div class="thumbnailEdit d-flex align-items-center mt-2">
+                <div class="thumbnailEditImage me-2" style="background-image: url('{{project.image}}');"></div>
+                <button type="button" class="btn btn-sm btn-outline-danger removeThumbnailEdit">Remove Image</button>
+            </div>
+        </div>
+        <div class="d-flex justify-content-end">
+            <button type="submit" class="btn btn-dark rounded-pill px-4">Save Changes</button>
+        </div>
+    </form>
+</div>
